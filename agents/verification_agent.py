@@ -115,7 +115,7 @@ Perform your full verification and return the JSON assessment.
         result["checked_at"] = datetime.utcnow().isoformat()
 
         score = result.get("trust_score", 0)
-        status = "✅ PASS" if score >= 60 else "❌ FAIL"
+        status = "PASS" if score >= 60 else "FAIL"
         print(f"\n[Verification Agent]")
         print(f"  Company    : {company}")
         print(f"  Trust Score: {score}/100  {status}")

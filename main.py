@@ -62,7 +62,7 @@ async def demo():
     print(f"  Stage       : {result['final_stage']}")
     if "deal" in result:
         d = result["deal"]
-        print(f"  Price/unit  : ₹{d.get('price_per_unit', 'N/A')}")
+        print(f"  Price/unit  : Rs.{d.get('price_per_unit', 'N/A')}")
         print(f"  Quantity    : {d.get('quantity', 'N/A')}")
         print(f"  Delivery    : {d.get('delivery_days', 'N/A')} days")
         print(f"  Payment     : {d.get('payment_terms', 'N/A')}")

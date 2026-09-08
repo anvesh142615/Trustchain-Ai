@@ -145,7 +145,7 @@ Assess the transaction health and return your JSON report.
         result["checked_at"] = datetime.utcnow().isoformat()
         result["days_elapsed"] = days_elapsed
 
-        status_icon = "✅" if result["health_score"] >= 70 else "⚠️" if result["health_score"] >= 50 else "❌"
+        status_icon = "[OK]" if result["health_score"] >= 70 else "[WARN]" if result["health_score"] >= 50 else "[ALERT]"
 
         print(f"\n[Monitor Agent]")
         print(f"  Health Score    : {result['health_score']}/100  {status_icon}")
@@ -153,7 +153,7 @@ Assess the transaction health and return your JSON report.
         print(f"  Payment Status  : {result['payment_status']}")
         print(f"  Days Elapsed    : {days_elapsed} (real)")
         print(f"  Days Delayed    : {days_delayed}")
-        print(f"  Breach Detected : {'❌ YES' if result.get('breach_detected') else '✅ No'}")
+        print(f"  Breach Detected : {'YES' if result.get('breach_detected') else 'No'}")
         if result.get("risk_signals"):
             print(f"  Risk Signals    : {', '.join(result['risk_signals'])}")
         print(f"  Action          : {result.get('recommendation', 'no_action').upper()}")

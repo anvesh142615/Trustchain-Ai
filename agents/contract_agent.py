@@ -139,7 +139,7 @@ Authorized Signatory (Buyer) _____________________
 
         print(f"\n[Contract Agent]")
         print(f"  Contract ID : {contract_id}")
-        print(f"  Total Value : ₹{total:,}")
+        print(f"  Total Value : Rs.{total:,}")
         print(f"  Saved to    : {filename}")
         print(f"  Hash        : {contract_hash}")
         print(f"  Delivery due: {delivery_due.strftime('%B %d, %Y')}")
